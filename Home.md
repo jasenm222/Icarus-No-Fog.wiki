@@ -14,7 +14,7 @@ There are 3 exe 7zips. They are in zips so they can be placed in the WindowsNoEd
 ![file replacement](https://github.com/user-attachments/assets/5642182c-510d-4233-ac33-a46bf4c9f067)
 
 
-These modifications only effect Prometheus and can be seen on Character select screen. No Fog and No Volumetric fog
+These modifications can be seen on Character select screen. No Fog and No Volumetric fog
 
 ![Character Select_no fog and no volumetric fog](https://github.com/user-attachments/assets/1fc15ef0-f4d8-466e-a31f-28286d32eecc)
 
